@@ -1,0 +1,3 @@
+D:/CppMedicalImageSegmentation/build/CMakeFiles/MedicalImageSegmentation.dir
+D:/CppMedicalImageSegmentation/build/CMakeFiles/ALL_BUILD.dir
+D:/CppMedicalImageSegmentation/build/CMakeFiles/ZERO_CHECK.dir
